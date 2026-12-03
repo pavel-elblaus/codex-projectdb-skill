@@ -1,6 +1,6 @@
 ---
 name: projectdb-constructor
-description: Разработка и проверка шаблонов, модулей, Twig/JSON/CSS/JS и карты ручной сборки ProjectDB с сохранением штатных контрактов. Включает семантическое ядро, техническое SEO, приёмку и перенос сайтов на ProjectDB.
+description: Разработка и проверка шаблонов, модулей, Twig/JSON/CSS/JS и карты ручной сборки ProjectDB с сохранением штатных контрактов. Включает PDF-модули, семантическое ядро, техническое SEO, приёмку и перенос сайтов на ProjectDB.
 ---
 
 # Конструктор ProjectDB
@@ -13,6 +13,7 @@ description: Разработка и проверка шаблонов, моду
 ## Справочники по задаче
 
 - **Вёрстка и структура.** [модули](references/projectdb-rules.md#4-разбор-макета-и-модульная-структура), [Twig и JSON](references/projectdb-rules.md#5-twig-конфигурации-и-содержимое), [сетка, меню и формы](references/projectdb-rules.md#6-системная-сетка-и-компоненты), [CSS и адаптивность](references/projectdb-rules.md#8-css-и-адаптивность).
+- **PDF-документы.** [настройка генератора, печатные бланки и сверка результата](references/pdf.md).
 - **Штатные механизмы.** [каталог базовых компонентов](references/base-components.md), [модальный интерфейс](references/projectdb-rules.md#9-шапка-и-модальные-окна), [загрузка и жизненный цикл JS](references/javascript.md#жизненный-цикл-модуля). Примеры конфигурации и оформления — [status.js](examples/status.js), [status.js.json](examples/status.js.json), [дополнение form2](examples/form2-theme.js).
 - **Ресурсы и сборка.** [системный кеш](references/projectdb-rules.md#сборка-ресурсов-для-публикации), [статический прототип и упаковка Twig](references/projectdb-rules.md#проверка-и-подготовка-статического-прототипа), [карта ручной сборки](references/projectdb-rules.md#10-карта-сборки-project-mapjson), [сверка с бэкапом](references/projectdb-rules.md#11-сверка-с-бэкапом-конструктора).
 - **SEO и миграция.** [семантическое ядро и структура](references/seo.md#семантическое-ядро-и-структура-нового-сайта), [страницы и шаблоны](references/seo.md#страницы-и-шаблоны), [серверная приёмка](references/seo.md#серверная-приёмка), [перенос действующего сайта](references/seo.md#перенос-действующего-сайта).

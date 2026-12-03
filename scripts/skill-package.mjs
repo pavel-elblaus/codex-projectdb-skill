@@ -9,6 +9,7 @@ export const skillFiles = [
 	'examples/status.js.json',
 	'references/base-components.md',
 	'references/javascript.md',
+	'references/pdf.md',
 	'references/projectdb-rules.md',
 	'references/seo.md',
 ];
