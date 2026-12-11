@@ -19,7 +19,7 @@
 | Язык HTML | `template/include/html.twig` | Базовый тег html берёт lang из `system.global.language`. Предпочитать системные данные вычислению языка по URL. Особенности автономного прототипа относятся к его адаптеру. |
 | Хлебные крошки | `module/breadcrumb/index.twig` | Есть BreadcrumbList; изученная схема — data.list с name/href и version. Отличающуюся согласованную схему не менять молча. |
 | Подсказки | `module/tooltip` | В изученной поставке CSS по data-tooltip/data-position, без собственного JS. Подключать только при реальной необходимости подсказки. |
-| Даты, маски, выбор значений | form2 `datetimepicker`, `mask`, `select`, `select2` | Использовать штатные поля по назначению. Телефонная маска не подходит комбинированному полю «Телефон / E-mail». |
+| Даты, маски, выбор значений | form2 `air-datepicker`, `datetimepicker`, `mask`, `select`, `select2` | [Локализация Air Datepicker](javascript.md#локализация-air-datepicker). Использовать штатные поля по назначению. Телефонная маска не подходит комбинированному полю «Телефон / E-mail». |
 
 ## HTML-карта сайта
 
