@@ -12,6 +12,7 @@ export const skillFiles = [
 	'references/pdf.md',
 	'references/projectdb-rules.md',
 	'references/seo.md',
+	'references/xls.md',
 ];
 
 export async function listFiles(root, prefix = '') {
